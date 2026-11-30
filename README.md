@@ -180,3 +180,17 @@ The downloads are not yet signed. Windows or macOS may show a warning when
 opening them. Only proceed if you trust the download; do not turn off your
 computer's security protections.
 <!-- END ping -->
+
+<!-- BEGIN midi -->
+## MIDI
+
+A character-cell MIDI and native project player using the Char Games synthesis
+engine, with track mixing, playlists and live visualizers.
+
+Early alpha downloads for Windows, macOS and Linux, plus a self-hostable browser
+bundle, are available under the `midi/v` tags in the
+[releases](https://github.com/carlclarke/chargames-releases/releases).
+
+Downloads are not yet signed. Windows or macOS may show a warning when opening
+them. Only proceed if you trust the download; do not turn off security protections.
+<!-- END midi -->
